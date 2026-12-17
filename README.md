@@ -193,6 +193,7 @@ The results demonstrated that the target exposed useful account and system infor
 
 
 Challenge 13 – NFS Exports
+
 <img width="346" height="85" alt="image" src="https://github.com/user-attachments/assets/b5ccd9dc-a729-43b3-a2cf-4e7e34aa0e43" />
 
 Objective: To identify Network File System (NFS) directories exported by the target and determine whether any shared directories are accessible over the network.
@@ -238,6 +239,7 @@ The result suggests that the DNS server did not provide the requested zone infor
 
 
 Challenge 16 – Version Detection
+
 <img width="559" height="346" alt="image" src="https://github.com/user-attachments/assets/e50a5782-083d-4de2-b613-ce18b770537c" />
 
 Objective: To identify the software versions of the services running on the target machine.
@@ -249,6 +251,7 @@ This is important because different software versions may have different vulnera
 
 
 Challenge 17 – OS Detection
+
 <img width="541" height="484" alt="image" src="https://github.com/user-attachments/assets/523b9242-0df6-48cd-b217-f1ac4815a9e6" />
 
 Objective: To identify the target machine's operating system using Nmap operating system detection.
@@ -263,6 +266,7 @@ This finding is consistent with the TTL fingerprinting results from Challenge 5.
 
 
 Challenge 18 – Finger Enumeration
+
 <img width="444" height="97" alt="image" src="https://github.com/user-attachments/assets/d20e6fc3-706f-4a0e-a40d-cdf47101b7d2" />
 
 Objective: To determine whether the target's Finger service reveals information about logged-in users and system accounts.
@@ -279,6 +283,7 @@ No user information was successfully retrieved through this enumeration attempt.
 
 
 Challenge 19 – RPC Info
+
 <img width="544" height="369" alt="image" src="https://github.com/user-attachments/assets/50ad950c-147e-47c5-9915-79642c98d106" />
 
 Objective: To identify Remote Procedure Call (RPC) services registered on the target machine.
@@ -290,6 +295,7 @@ The results were examined to identify service names, protocol types and associat
 
 
 Challenge 20 – DNSSEC Enumeration
+
 <img width="546" height="310" alt="image" src="https://github.com/user-attachments/assets/f8236714-a3f6-47b4-847d-d1beaff2429e" />
 
 Objective: To investigate DNSSEC-related information and determine whether DNSSEC records expose additional information about the target's DNS infrastructure.
@@ -309,6 +315,7 @@ Therefore, the challenge's intended DNSSEC information disclosure could not be c
 Advanced enumeration involves investigating additional network characteristics, DNS behaviour, IPv6 connectivity and time synchronisation.
 
 Challenge 23 – DNS Cache Snooping
+
 <img width="558" height="372" alt="image" src="https://github.com/user-attachments/assets/c8a3a96a-a0e1-4ed5-b1c7-8fd9149918d8" />
 
 Objective: To determine whether a DNS server has previously resolved a particular domain by examining its cached DNS responses.
@@ -324,6 +331,7 @@ Therefore, the presence of the requested domain in the DNS cache could not be co
 
 
 Challenge 27 – IPv6 Discovery
+
 <img width="550" height="214" alt="image" src="https://github.com/user-attachments/assets/5d678e5a-dbbb-4bfe-91c8-eb315b833c97" />
 
 Objective: To investigate whether the target machine responds to IPv6-based network scanning and identify services accessible through IPv6.
@@ -338,6 +346,7 @@ IPv6 discovery is important because systems may expose network services through 
 
 
 Challenge 28 – NTP Trace
+
 <img width="532" height="54" alt="image" src="https://github.com/user-attachments/assets/20107c2d-0338-4be1-b89f-626449e9eddb" />
 
 Objective: To investigate the NTP synchronisation hierarchy and determine the time source information reported by the NTP service.

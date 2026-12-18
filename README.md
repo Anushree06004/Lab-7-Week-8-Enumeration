@@ -1,6 +1,6 @@
 # Lab-7-Week-8-Enumeration
  IKB21403 – Vulnerability Analysis
-
+ANUSHREE A/P KUMARA SWAMY L01-B01
 Kali Linux | Windows Command Prompt | Metasploitable 2**
 
 ## 1. Project Overview

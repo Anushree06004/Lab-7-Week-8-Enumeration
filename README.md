@@ -96,6 +96,7 @@ TTL fingerprinting provides an initial operating system estimate, although it is
 
 
 Challenge 7 – SMTP VRFY / EXPN
+
 <img width="729" height="309" alt="image" src="https://github.com/user-attachments/assets/7315dac5-f7c9-4a6b-960e-a71b7f5e0656" />
 
 Objective: To investigate whether the SMTP service reveals valid email accounts through the VRFY and EXPN commands.

@@ -149,6 +149,7 @@ Identifying the service version is important because outdated software may conta
 
 
 Challenge 10 – Anonymous FTP Login
+
 <img width="705" height="682" alt="image" src="https://github.com/user-attachments/assets/4121d6c6-6023-4db3-a63c-9f98c152f70b" />
 
 Objective: To determine whether the FTP server permits users to access files without providing a legitimate account.

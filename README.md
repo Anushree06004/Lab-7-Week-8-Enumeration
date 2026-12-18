@@ -166,6 +166,7 @@ Allowing anonymous access can expose files to unauthorised users if sensitive in
 Intermediate enumeration focuses on collecting more detailed information about network services, user accounts, system configurations and service versions.
 
 Challenge 11 – SMB NSE Enumeration
+
 <img width="714" height="426" alt="image" src="https://github.com/user-attachments/assets/6c6ec41b-552b-4abd-8abe-14f69bd4e093" />
 <img width="727" height="759" alt="image" src="https://github.com/user-attachments/assets/d8535ca5-695c-4d70-9713-c4372877d465" />
 <img width="550" height="706" alt="image" src="https://github.com/user-attachments/assets/a9ec7b83-7a02-451c-a67d-c0364cbbc12d" />
@@ -180,6 +181,7 @@ The discovered user accounts provide useful information about the target's accou
 
 
 Challenge 12 – Enum4linux
+
 <img width="559" height="408" alt="image" src="https://github.com/user-attachments/assets/a93df488-f2b6-4ed8-b8dc-57434833fca3" />
 <img width="544" height="381" alt="image" src="https://github.com/user-attachments/assets/32836027-b28d-480d-a5c9-3df5de1abf7c" />
 <img width="553" height="502" alt="image" src="https://github.com/user-attachments/assets/b7d18f61-fcf8-4be9-b161-fa61c154a236" />
@@ -208,6 +210,7 @@ This indicates that no NFS exports were listed by the query at the time of testi
 
 
 Challenge 14 – SNMP NSE
+
 <img width="535" height="325" alt="image" src="https://github.com/user-attachments/assets/d2ccd960-41d0-44ec-9aa8-71cb908235f1" />
 
 Objective: To use Nmap's NSE scripts to investigate the SNMP service and identify system descriptions or information about running processes.
@@ -223,6 +226,7 @@ This demonstrates the importance of verifying service availability before attemp
 
 
 Challenge 15 – DNS Zone Transfer
+
 <img width="505" height="121" alt="image" src="https://github.com/user-attachments/assets/57075f7a-f7f6-4c06-8706-5ec6f6ba7659" />
 
 Objective: To determine whether the DNS server permits an unauthorised zone transfer that could reveal the complete collection of DNS records for a domain.
